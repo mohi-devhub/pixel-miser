@@ -1,0 +1,101 @@
+# Purpose: record pilot limits and the scientific experiment settings.
+# Scope: these are inputs and thresholds, never claims of measured model performance.
+[model]
+id = "thinkingmachines/Inkling-2-Small"
+effort = 0.0
+max_output_tokens = 4096
+lora_rank = 8
+sft_epochs = 1
+rl_group_size = 4
+rl_groups_per_batch = 8
+rl_max_steps = 8
+rs_max_rounds = 2
+sft_learning_rate = 0.0001
+rl_learning_rate = 0.00001
+train_batch_size = 32
+
+[prices]
+prefill = 0.30
+cached_prefill = 0.03
+sample = 1.00
+train = 1.50
+tokens_per_unit = 1000000
+
+[budget]
+cap_usd = 20.0
+margin = 0.50
+phase0_usd = 0.10
+phase1_usd = 3.50
+phase2_usd = 5.0
+phase3_usd = 9.40
+phase4_usd = 0.0
+resolution_usd = 0.50
+unallocated_usd = 1.50
+
+
+[dsl]
+canvas_side = 32
+image_side = 256
+foreground_colours = 8
+background_colours = 1
+max_commands = 256
+invalid_fraction_limit = 0.10
+fidelity_gate = 0.95
+shortness_weight = 0.50
+minimum_foreground_fraction = 0.20
+
+[data]
+train_families = ["spaceship", "mushroom", "robot", "house", "tree", "fish"]
+heldout_families = ["duck", "cactus"]
+candidate_train_icons = 2000
+development_icons = 48
+test_instances = 36
+test_palettes_positions = 32
+test_families = 32
+deterministic_samples = 1
+stochastic_samples = 4
+deterministic_temperature = 0.0
+stochastic_temperature = 0.8
+saved_examples = 10
+gif_min = 3
+gif_max = 4
+thread_min_posts = 3
+thread_max_posts = 4
+
+[analysis]
+seed = 1729
+bootstrap_resamples = 2000
+confidence = 0.95
+minimum_joint_faithful_icons = 20
+faithful_share_tolerance = 0.05
+mean_fidelity_tolerance = 0.01
+success_length_ratio = 0.80
+success_upper_ratio_ci = 1.00
+base_near_reference_ratio = 1.20
+base_stop_share_above = 0.50
+zero_variance_stop_share_above = 0.50
+truncation_is_stop_gate = false
+minimum_finish_gain = 0.10
+token_ratio_success = 0.80
+
+[reward]
+token_bonus_weight = 0.25
+command_bonus_weight = 0.25
+
+[probe]
+cost_sample_count = 1000
+synthetic_logprob = 0.0
+synthetic_advantage = 1.0
+
+[resolution]
+development_icons = 10
+low_side = 256
+preferred_high_side = 640
+high_image_token_cap = 300
+minimum_fidelity_gain = 0.01
+minimum_paired_wins = 6
+maximum_faithful_share_drop = 0.0
+maximum_parse_rate_drop = 0.0
+truncation_stop_above = 0.20
+documented_model_dimension_max = 4096
+diagnostic_sides = [640, 512, 4096, 672]

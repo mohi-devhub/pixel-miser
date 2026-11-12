@@ -1,0 +1,5 @@
+# Purpose: encode the user's standing request-failure policy separately from frozen model inputs.
+# Scope: request transport/HTTP failures; parse errors and truncation remain model outcomes.
+max_retries = 1
+stop_failure_share_above = 0.05
+charge_full_reservation = true

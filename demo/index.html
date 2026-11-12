@@ -1,0 +1,370 @@
+<!-- Purpose: inspect real target, base, and trained drawings from the Pixel Miser pilot. -->
+<!-- Scope: static saved data and pre-rendered NumPy frames; no model code is executed. -->
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pixel Miser · a post-training pilot</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #19251c;
+      --muted: #536255;
+      --paper: #f5f6f1;
+      --rule: #bdc7b9;
+      --green: #245b3d;
+      --soft: #e6ece2;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font:
+        16px/1.5 -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 42px 36px 70px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 20px;
+    }
+    h1 {
+      font-size: clamp(36px, 5vw, 64px);
+      font-weight: 650;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      margin: 0;
+    }
+    header a {
+      color: var(--green);
+      text-underline-offset: 4px;
+      white-space: nowrap;
+    }
+    .intro {
+      max-width: 66ch;
+      font-size: 18px;
+      color: var(--muted);
+      margin: 20px 0 30px;
+    }
+    .controls {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    label {
+      min-width: 0;
+      max-width: 100%;
+      grid-template-columns: minmax(0, 1fr);
+      display: grid;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 650;
+    }
+    select,
+    button,
+    input {
+      font: inherit;
+    }
+    select {
+      min-width: 0;
+      width: 100%;
+      background: white;
+      border: 1px solid var(--rule);
+      padding: 10px 34px 10px 12px;
+      border-radius: 6px;
+      color: var(--ink);
+      max-width: 100%;
+    }
+    select:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--green);
+      outline-offset: 4px;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .panel {
+      border-left: 1px solid transparent;
+      padding: 22px 20px 24px;
+    }
+    .panel:first-child {
+      padding-left: 20px;
+    }
+    .panel:last-child {
+      padding-right: 20px;
+    }
+    .panel + .panel {
+      border-left: 1px solid var(--rule);
+    }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 3px;
+    }
+    .subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      min-height: 22px;
+      margin: 0 0 17px;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      image-rendering: pixelated;
+      background: var(--soft);
+    }
+    .counter {
+      font:
+        600 15px/1.4 ui-monospace,
+        SFMono-Regular,
+        Consolas,
+        monospace;
+      min-height: 25px;
+      margin-top: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    .metrics {
+      font-size: 13px;
+      color: var(--muted);
+      min-height: 40px;
+      margin-top: 6px;
+    }
+    .playback {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 23px 0;
+    }
+    .playback button {
+      border: 1px solid var(--green);
+      border-radius: 6px;
+      background: var(--green);
+      color: white;
+      padding: 10px 19px;
+      font-weight: 650;
+      cursor: pointer;
+      min-width: 104px;
+    }
+    .playback button.secondary {
+      background: transparent;
+      color: var(--green);
+      min-width: auto;
+    }
+    .playback button:hover {
+      filter: brightness(0.9);
+    }
+    .playback input {
+      accent-color: var(--green);
+      flex: 1;
+      min-width: 60px;
+      cursor: pointer;
+    }
+    .playback output {
+      font:
+        13px ui-monospace,
+        monospace;
+      min-width: 45px;
+      text-align: right;
+    }
+    details {
+      border-top: 1px solid var(--rule);
+      padding: 16px 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+      font-size: 14px;
+    }
+    pre {
+      overflow: auto;
+      background: #e9ede5;
+      padding: 18px;
+      border-radius: 5px;
+      font:
+        13px/1.6 ui-monospace,
+        SFMono-Regular,
+        Consolas,
+        monospace;
+      max-height: 280px;
+      tab-size: 2;
+    }
+    .programs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 84ch;
+      margin-top: 23px;
+    }
+    ::selection {
+      background: #cce5cb;
+      color: #102116;
+    }
+    a {
+      color: var(--green);
+    }
+    button:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+    @media (max-width: 680px) {
+      main {
+        padding: 25px 20px 40px;
+      }
+      header {
+        align-items: flex-start;
+      }
+      header a {
+        font-size: 13px;
+      }
+      .intro {
+        font-size: 16px;
+        margin-bottom: 24px;
+      }
+      .controls {
+        gap: 15px;
+      }
+      .controls label {
+        width: 100%;
+      }
+      .sheet {
+        grid-template-columns: 1fr;
+      }
+      .panel,
+      .panel:first-child,
+      .panel:last-child {
+        border-left: 0;
+        padding: 22px 0;
+      }
+      .panel + .panel {
+        border-left: 0;
+        border-top: 1px solid var(--rule);
+      }
+      canvas {
+        max-width: 360px;
+        margin: auto;
+      }
+      .programs {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .playback {
+        position: sticky;
+        bottom: 0;
+        background: var(--paper);
+        border-top: 1px solid var(--rule);
+        z-index: 1;
+      }
+      .playback button {
+        padding: 10px 12px;
+        min-width: 84px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <h1>Pixel Miser</h1>
+      <a href="../RESULTS.md">Read the pilot results ↗</a>
+    </header>
+    <p class="intro">
+      Can a vision model draw accurately and answer directly? Watch the actual
+      programs, one command at a time. Every score comes from code.
+    </p>
+    <div class="controls">
+      <label>Locked test icon<select id="icon"></select></label
+      ><label>Trained checkpoint<select id="model"></select></label>
+    </div>
+    <section class="sheet" aria-label="Drawing comparison">
+      <article class="panel">
+        <h2>Target</h2>
+        <p class="subtitle" id="target-subtitle">Generated reference</p>
+        <canvas
+          id="target"
+          width="32"
+          height="32"
+          aria-label="Target pixel art"
+        ></canvas>
+        <div class="counter" id="target-counter"></div>
+        <div class="metrics">Pruned reference program; not proven optimal.</div>
+      </article>
+      <article class="panel">
+        <h2>Base</h2>
+        <p class="subtitle">Inkling 2 Small · strong prompt</p>
+        <canvas
+          id="base"
+          width="32"
+          height="32"
+          aria-label="Base model drawing"
+        ></canvas>
+        <div class="counter" id="base-counter"></div>
+        <div class="metrics" id="base-metrics"></div>
+      </article>
+      <article class="panel">
+        <h2 id="trained-title">Trained</h2>
+        <p class="subtitle" id="trained-subtitle"></p>
+        <canvas
+          id="trained"
+          width="32"
+          height="32"
+          aria-label="Trained model drawing"
+        ></canvas>
+        <div class="counter" id="trained-counter"></div>
+        <div class="metrics" id="trained-metrics"></div>
+      </article>
+    </section>
+    <div class="playback">
+      <button id="play" type="button">Play</button
+      ><button id="restart" class="secondary" type="button">Restart</button
+      ><input
+        id="stroke"
+        type="range"
+        min="0"
+        value="0"
+        step="1"
+        aria-label="Stroke position"
+      /><output id="position" for="stroke"></output>
+    </div>
+    <div class="programs">
+      <details>
+        <summary>Base program</summary>
+        <pre id="base-code"></pre>
+      </details>
+      <details>
+        <summary>Trained program</summary>
+        <pre id="trained-code"></pre>
+      </details>
+    </div>
+    <p class="note" id="note">Loading saved pilot data…</p>
+    <noscript
+      >This local demo needs JavaScript to replay its saved frames. Read
+      RESULTS.md for the static results.</noscript
+    >
+  </main>
+  <script src="data.js"></script>
+  <script src="player.js"></script>
+</html>

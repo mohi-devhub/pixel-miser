@@ -1,0 +1,34 @@
+# Keep credentials and local dependencies out of version control.
+# Commit only reproducible source, evidence, and experiment records.
+.env
+.env.*
+!.env.example
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+runs/
+*.log
+.ruff_cache/
+.impeccable/
+
+# Private operator and launch material must never be published.
+.private/
+launch/
+THREAD.md
+thread_draft.py
+AGENTS.md
+PLAN.md
+PRODUCT.md
+DESIGN.md
+demo-design.md
+decisions.tsv
+evidence/outputs/
+evidence/training/
+evidence/*session*.md
+evidence/*review*.md
+evidence/*-checkpoint.md
+evidence/*-sampler.md
+evidence/storage*.md
+evidence/*launch*.md
