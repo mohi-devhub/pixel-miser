@@ -1,0 +1,401 @@
+icon_id,stratum,family,method,reference_commands,fidelity,faithful,exact_match,finished,parse_ok,parse_error,stop_reason,commands,attempted_commands,clipped_commands,invalid_fraction,output_tokens,foreground_accuracy,target_foreground_pixels,render_foreground_pixels
+instances-spaceship-3729000,instances,spaceship,base,6,0.9931640625,True,False,True,True,,stop,6,6,0,0.0,2216,0.9725490196078431,255,255
+instances-mushroom-3729008,instances,mushroom,base,8,0.9970703125,True,False,True,True,,stop,8,8,0,0.0,2388,0.9915014164305949,353,350
+instances-robot-3729009,instances,robot,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,437,0
+instances-house-3729010,instances,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,474,0
+instances-tree-3729013,instances,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,390,0
+instances-fish-3729014,instances,fish,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,315,0
+instances-spaceship-3729015,instances,spaceship,base,6,0.9970703125,True,False,True,True,,stop,7,7,0,0.0,1826,1.0,295,298
+instances-mushroom-3729021,instances,mushroom,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1857,1.0,426,426
+instances-robot-3729022,instances,robot,base,8,0.947265625,False,False,True,True,,stop,8,8,0,0.0,1568,0.8695652173913043,414,414
+instances-house-3729025,instances,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,386,0
+instances-tree-3729026,instances,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,363,0
+instances-fish-3729027,instances,fish,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,369,0
+instances-spaceship-3729028,instances,spaceship,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,283,0
+instances-mushroom-3729032,instances,mushroom,base,8,0.5703125,False,False,True,True,,stop,2,2,0,0.0,631,0.0,400,336
+instances-robot-3729033,instances,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1273,1.0,492,492
+instances-house-3729034,instances,house,base,8,0.9951171875,True,False,True,True,,stop,8,8,0,0.0,1979,0.9889135254988913,451,451
+instances-tree-3729035,instances,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,409,0
+instances-fish-3729037,instances,fish,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,342,0
+instances-spaceship-3729038,instances,spaceship,base,6,0.9873046875,True,False,True,True,,stop,6,6,0,0.0,2695,0.9516728624535316,269,256
+instances-mushroom-3729041,instances,mushroom,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,2007,1.0,342,342
+instances-robot-3729042,instances,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1464,1.0,496,496
+instances-house-3729044,instances,house,base,8,0.953125,True,False,True,True,,stop,8,8,0,0.0,1481,0.8883720930232558,430,386
+instances-tree-3729045,instances,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,370,0
+instances-fish-3729046,instances,fish,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,339,0
+instances-spaceship-3729047,instances,spaceship,base,6,0.9833984375,True,False,True,True,,stop,7,7,0,0.0,3492,0.9543973941368078,307,296
+instances-mushroom-3729048,instances,mushroom,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,3082,1.0,400,400
+instances-robot-3729050,instances,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1908,1.0,498,498
+instances-house-3729051,instances,house,base,8,0.998046875,True,False,True,True,,stop,8,8,0,0.0,2324,0.9961389961389961,518,518
+instances-tree-3729053,instances,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,379,0
+instances-fish-3729054,instances,fish,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,359,0
+instances-spaceship-3729056,instances,spaceship,base,6,1.0,True,True,True,True,,stop,7,7,0,0.0,1862,1.0,338,338
+instances-mushroom-3729059,instances,mushroom,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,3339,1.0,366,366
+instances-robot-3729060,instances,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1635,1.0,416,416
+instances-house-3729061,instances,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,430,0
+instances-tree-3729062,instances,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,390,0
+instances-fish-3729063,instances,fish,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,362,0
+palettes_positions-spaceship-4729000,palettes_positions,spaceship,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,361,0
+palettes_positions-mushroom-4729001,palettes_positions,mushroom,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,327,0
+palettes_positions-robot-4729002,palettes_positions,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,2580,1.0,412,412
+palettes_positions-house-4729003,palettes_positions,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,386,0
+palettes_positions-tree-4729005,palettes_positions,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,358,0
+palettes_positions-fish-4729006,palettes_positions,fish,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,338,0
+palettes_positions-spaceship-4729007,palettes_positions,spaceship,base,6,1.0,True,True,True,True,,stop,7,7,0,0.0,3199,1.0,310,310
+palettes_positions-mushroom-4729009,palettes_positions,mushroom,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,2324,1.0,420,420
+palettes_positions-robot-4729010,palettes_positions,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1481,1.0,538,538
+palettes_positions-house-4729017,palettes_positions,house,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,2569,1.0,448,448
+palettes_positions-tree-4729018,palettes_positions,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,351,0
+palettes_positions-fish-4729022,palettes_positions,fish,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,358,0
+palettes_positions-spaceship-4729023,palettes_positions,spaceship,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,309,0
+palettes_positions-mushroom-4729025,palettes_positions,mushroom,base,8,0.591796875,False,False,True,True,,stop,2,2,0,0.0,1129,0.2225,400,336
+palettes_positions-robot-4729026,palettes_positions,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,1516,1.0,472,472
+palettes_positions-house-4729033,palettes_positions,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,544,0
+palettes_positions-tree-4729034,palettes_positions,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,375,0
+palettes_positions-fish-4729035,palettes_positions,fish,base,5,0.5576171875,False,False,True,True,,stop,2,2,0,0.0,727,0.1408839779005525,362,336
+palettes_positions-spaceship-4729036,palettes_positions,spaceship,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,283,0
+palettes_positions-mushroom-4729038,palettes_positions,mushroom,base,8,0.521484375,False,False,True,True,,stop,2,2,0,0.0,765,0.0,342,336
+palettes_positions-robot-4729039,palettes_positions,robot,base,8,0.994140625,True,False,True,True,,stop,7,7,0,0.0,1910,0.9899749373433584,399,397
+palettes_positions-house-4729040,palettes_positions,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,428,0
+palettes_positions-tree-4729041,palettes_positions,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,375,0
+palettes_positions-fish-4729042,palettes_positions,fish,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,351,0
+palettes_positions-spaceship-4729045,palettes_positions,spaceship,base,6,0.9970703125,True,False,True,True,,stop,6,6,0,0.0,2594,1.0,315,318
+palettes_positions-mushroom-4729049,palettes_positions,mushroom,base,8,0.9912109375,True,False,True,True,,stop,8,8,0,0.0,2639,1.0,445,454
+palettes_positions-robot-4729050,palettes_positions,robot,base,8,1.0,True,True,True,True,,stop,8,8,0,0.0,3292,1.0,372,372
+palettes_positions-house-4729051,palettes_positions,house,base,8,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,386,0
+palettes_positions-tree-4729052,palettes_positions,tree,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,377,0
+palettes_positions-fish-4729054,palettes_positions,fish,base,5,0.490234375,False,False,True,True,,stop,2,2,0,0.0,495,0.0,360,336
+palettes_positions-spaceship-4729055,palettes_positions,spaceship,base,6,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,287,0
+palettes_positions-mushroom-4729056,palettes_positions,mushroom,base,8,0.998046875,True,False,True,True,,stop,7,7,0,0.0,3068,0.9934640522875817,306,306
+families-duck-5729000,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,330,0
+families-cactus-5729001,families,cactus,base,7,0.9990234375,True,False,True,True,,stop,7,7,0,0.0,2038,0.997093023255814,344,343
+families-duck-5729002,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,323,0
+families-cactus-5729003,families,cactus,base,7,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,330,0
+families-duck-5729004,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,293,0
+families-cactus-5729005,families,cactus,base,7,0.998046875,True,False,True,True,,stop,7,7,0,0.0,2426,0.9947780678851175,383,381
+families-duck-5729006,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,323,0
+families-cactus-5729007,families,cactus,base,7,1.0,True,True,True,True,,stop,7,7,0,0.0,2747,1.0,368,368
+families-duck-5729008,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,293,0
+families-cactus-5729009,families,cactus,base,7,0.9970703125,True,False,True,True,,stop,7,7,0,0.0,1791,0.9925187032418953,401,398
+families-duck-5729010,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,335,0
+families-cactus-5729011,families,cactus,base,7,0.998046875,True,False,True,True,,stop,7,7,0,0.0,2552,0.9945652173913043,368,366
+families-duck-5729012,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,334,0
+families-cactus-5729013,families,cactus,base,7,0.9921875,True,False,True,True,,stop,6,6,0,0.0,2245,1.0,347,355
+families-duck-5729014,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,310,0
+families-cactus-5729015,families,cactus,base,7,0.9658203125,True,False,True,True,,stop,7,7,0,0.0,3041,0.9357326478149101,389,374
+families-duck-5729016,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,293,0
+families-cactus-5729017,families,cactus,base,7,0.9970703125,True,False,True,True,,stop,7,7,0,0.0,1994,0.9924050632911392,395,392
+families-duck-5729018,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,293,0
+families-cactus-5729019,families,cactus,base,7,0.9970703125,True,False,True,True,,stop,7,7,0,0.0,1744,0.9920424403183024,377,374
+families-duck-5729020,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,319,0
+families-cactus-5729021,families,cactus,base,7,0.7568359375,False,False,True,True,,stop,7,7,0,0.0,1699,0.713903743315508,374,465
+families-duck-5729022,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,319,0
+families-cactus-5729023,families,cactus,base,7,0.9970703125,True,False,True,True,,stop,7,7,0,0.0,1856,0.9922279792746114,386,383
+families-duck-5729024,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,303,0
+families-cactus-5729025,families,cactus,base,7,0.7607421875,False,False,True,True,,stop,7,7,0,0.0,3390,0.720626631853786,383,466
+families-duck-5729026,families,duck,base,5,0.5283203125,False,False,True,True,,stop,2,2,0,0.0,442,0.0,347,336
+families-cactus-5729027,families,cactus,base,7,0.98046875,True,False,True,True,,stop,7,7,0,0.0,2414,0.946524064171123,374,354
+families-duck-5729028,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,347,0
+families-cactus-5729029,families,cactus,base,7,0.9970703125,True,False,True,True,,stop,7,7,0,0.0,2295,0.9913793103448276,348,345
+families-duck-5729030,families,duck,base,5,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,347,0
+families-cactus-5729031,families,cactus,base,7,0.0,False,False,False,False,expected one closed pixel fence,length,,0,,0.0,4096,,359,0
+instances-spaceship-3729000,instances,spaceship,sft,6,0.982421875,True,False,True,True,,stop,5,5,0,0.0,63,0.9294117647058824,255,237
+instances-mushroom-3729008,instances,mushroom,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,88,1.0,353,353
+instances-robot-3729009,instances,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,437,437
+instances-house-3729010,instances,house,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,474,474
+instances-tree-3729013,instances,tree,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,61,1.0,390,390
+instances-fish-3729014,instances,fish,sft,6,0.986328125,True,False,True,True,,stop,6,6,0,0.0,68,0.9555555555555556,315,315
+instances-spaceship-3729015,instances,spaceship,sft,6,1.0,True,True,True,True,,stop,6,6,0,0.0,74,1.0,295,295
+instances-mushroom-3729021,instances,mushroom,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,88,1.0,426,426
+instances-robot-3729022,instances,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,414,414
+instances-house-3729025,instances,house,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,386,386
+instances-tree-3729026,instances,tree,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,61,1.0,363,363
+instances-fish-3729027,instances,fish,sft,6,1.0,True,True,True,True,,stop,6,6,0,0.0,68,1.0,369,369
+instances-spaceship-3729028,instances,spaceship,sft,6,1.0,True,True,True,True,,stop,6,6,0,0.0,74,1.0,283,283
+instances-mushroom-3729032,instances,mushroom,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,88,1.0,400,400
+instances-robot-3729033,instances,robot,sft,8,0.9853515625,True,False,True,True,,stop,8,8,0,0.0,96,0.9695121951219512,492,492
+instances-house-3729034,instances,house,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,451,451
+instances-tree-3729035,instances,tree,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,61,1.0,409,409
+instances-fish-3729037,instances,fish,sft,6,0.9921875,True,False,True,True,,stop,6,6,0,0.0,68,0.9766081871345029,342,342
+instances-spaceship-3729038,instances,spaceship,sft,6,0.9970703125,True,False,True,True,,stop,6,6,0,0.0,74,0.9888475836431226,269,266
+instances-mushroom-3729041,instances,mushroom,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,88,1.0,342,342
+instances-robot-3729042,instances,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,496,496
+instances-house-3729044,instances,house,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,430,430
+instances-tree-3729045,instances,tree,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,61,1.0,370,370
+instances-fish-3729046,instances,fish,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,57,1.0,339,339
+instances-spaceship-3729047,instances,spaceship,sft,6,1.0,True,True,True,True,,stop,6,6,0,0.0,74,1.0,307,307
+instances-mushroom-3729048,instances,mushroom,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,88,1.0,400,400
+instances-robot-3729050,instances,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,498,498
+instances-house-3729051,instances,house,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,518,518
+instances-tree-3729053,instances,tree,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,61,1.0,379,379
+instances-fish-3729054,instances,fish,sft,6,0.99609375,True,False,True,True,,stop,6,6,0,0.0,68,0.9888579387186629,359,359
+instances-spaceship-3729056,instances,spaceship,sft,6,1.0,True,True,True,True,,stop,6,6,0,0.0,74,1.0,338,338
+instances-mushroom-3729059,instances,mushroom,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,88,1.0,366,366
+instances-robot-3729060,instances,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,416,416
+instances-house-3729061,instances,house,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,430,430
+instances-tree-3729062,instances,tree,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,61,1.0,390,390
+instances-fish-3729063,instances,fish,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,57,1.0,362,362
+palettes_positions-spaceship-4729000,palettes_positions,spaceship,sft,6,0.958984375,True,False,True,True,,stop,6,6,0,0.0,74,1.0,361,403
+palettes_positions-mushroom-4729001,palettes_positions,mushroom,sft,8,0.9443359375,False,False,True,True,,stop,7,7,0,0.0,77,0.8256880733944955,327,272
+palettes_positions-robot-4729002,palettes_positions,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,412,412
+palettes_positions-house-4729003,palettes_positions,house,sft,8,0.7998046875,False,False,True,True,,stop,6,6,0,0.0,74,0.5233160621761658,386,382
+palettes_positions-tree-4729005,palettes_positions,tree,sft,5,0.8310546875,False,False,True,True,,stop,5,5,0,0.0,61,0.6787709497206704,358,362
+palettes_positions-fish-4729006,palettes_positions,fish,sft,5,0.9287109375,False,False,True,True,,stop,5,5,0,0.0,57,0.7840236686390533,338,338
+palettes_positions-spaceship-4729007,palettes_positions,spaceship,sft,6,0.982421875,True,False,True,True,,stop,5,5,0,0.0,63,0.9419354838709677,310,292
+palettes_positions-mushroom-4729009,palettes_positions,mushroom,sft,8,0.9384765625,False,False,True,True,,stop,8,8,0,0.0,88,0.85,420,357
+palettes_positions-robot-4729010,palettes_positions,robot,sft,8,1.0,True,True,True,True,,stop,8,8,0,0.0,96,1.0,538,538
+palettes_positions-house-4729017,palettes_positions,house,sft,8,0.7939453125,False,False,True,True,,stop,10,10,0,0.0,118,0.5379464285714286,448,311
+palettes_positions-tree-4729018,palettes_positions,tree,sft,5,0.9599609375,True,False,True,True,,stop,5,5,0,0.0,61,0.9259259259259259,351,346
+palettes_positions-fish-4729022,palettes_positions,fish,sft,6,0.9267578125,False,False,True,True,,stop,6,6,0,0.0,68,0.7905027932960894,358,354
+palettes_positions-spaceship-4729023,palettes_positions,spaceship,sft,6,0.9404296875,False,False,True,True,,stop,5,5,0,0.0,63,0.8025889967637541,309,269
+palettes_positions-mushroom-4729025,palettes_positions,mushroom,sft,8,0.9921875,True,False,True,True,,stop,8,8,0,0.0,88,0.98,400,392
+palettes_positions-robot-4729026,palettes_positions,robot,sft,8,0.90234375,False,False,True,True,,stop,8,8,0,0.0,96,0.809322033898305,472,462
+palettes_positions-house-4729033,palettes_positions,house,sft,8,0.900390625,False,False,True,True,,stop,6,6,0,0.0,74,0.8125,544,466
+palettes_positions-tree-4729034,palettes_positions,tree,sft,5,0.833984375,False,False,True,True,,stop,5,5,0,0.0,61,0.7306666666666667,375,384
+palettes_positions-fish-4729035,palettes_positions,fish,sft,5,0.916015625,False,False,True,True,,stop,5,5,0,0.0,57,0.7624309392265194,362,362
+palettes_positions-spaceship-4729036,palettes_positions,spaceship,sft,6,0.9248046875,False,False,True,True,,stop,5,5,0,0.0,63,0.7279151943462897,283,251
+palettes_positions-mushroom-4729038,palettes_positions,mushroom,sft,8,0.9345703125,False,False,True,True,,stop,7,7,0,0.0,77,0.804093567251462,342,279
+palettes_positions-robot-4729039,palettes_positions,robot,sft,8,1.0,True,True,True,True,,stop,7,7,0,0.0,85,1.0,399,399
+palettes_positions-house-4729040,palettes_positions,house,sft,8,0.78125,False,False,True,True,,stop,7,7,0,0.0,85,0.616822429906542,428,464
+palettes_positions-tree-4729041,palettes_positions,tree,sft,5,0.95703125,True,False,True,True,,stop,5,5,0,0.0,61,0.9386666666666666,375,379
+palettes_positions-fish-4729042,palettes_positions,fish,sft,5,0.99609375,True,False,True,True,,stop,5,5,0,0.0,57,0.9886039886039886,351,351
+palettes_positions-spaceship-4729045,palettes_positions,spaceship,sft,6,0.9794921875,True,False,True,True,,stop,6,6,0,0.0,74,0.9333333333333333,315,315
+palettes_positions-mushroom-4729049,palettes_positions,mushroom,sft,8,0.7412109375,False,False,True,True,,stop,7,7,0,0.0,77,0.5820224719101124,445,367
+palettes_positions-robot-4729050,palettes_positions,robot,sft,8,0.6455078125,False,False,True,True,,stop,8,8,0,0.0,96,0.3064516129032258,372,372
+palettes_positions-house-4729051,palettes_positions,house,sft,8,0.8828125,False,False,True,True,,stop,8,8,0,0.0,96,0.689119170984456,386,281
+palettes_positions-tree-4729052,palettes_positions,tree,sft,5,0.890625,False,False,True,True,,stop,5,5,0,0.0,61,0.8090185676392573,377,374
+palettes_positions-fish-4729054,palettes_positions,fish,sft,5,1.0,True,True,True,True,,stop,5,5,0,0.0,57,1.0,360,360
+palettes_positions-spaceship-4729055,palettes_positions,spaceship,sft,6,0.8291015625,False,False,True,True,,stop,6,6,0,0.0,74,0.6898954703832753,287,324
+palettes_positions-mushroom-4729056,palettes_positions,mushroom,sft,8,0.990234375,True,False,True,True,,stop,7,7,0,0.0,77,0.9673202614379085,306,298
+families-duck-5729000,families,duck,sft,5,0.9287109375,False,False,True,True,,stop,5,5,0,0.0,55,0.9333333333333333,330,359
+families-cactus-5729001,families,cactus,sft,7,0.98828125,True,False,True,True,,stop,5,5,0,0.0,63,0.9796511627906976,344,343
+families-duck-5729002,families,duck,sft,5,0.994140625,True,False,True,True,,stop,6,6,0,0.0,66,0.9814241486068112,323,317
+families-cactus-5729003,families,cactus,sft,7,0.986328125,True,False,True,True,,stop,5,5,0,0.0,63,0.9818181818181818,330,333
+families-duck-5729004,families,duck,sft,5,0.931640625,False,False,True,True,,stop,4,4,0,0.0,46,0.931740614334471,293,323
+families-cactus-5729005,families,cactus,sft,7,0.0,False,False,False,False,colour or integer,stop,,7,,0.14285714285714285,89,,383,0
+families-duck-5729006,families,duck,sft,5,0.9384765625,False,False,True,True,,stop,5,5,0,0.0,55,0.9845201238390093,323,376
+families-cactus-5729007,families,cactus,sft,7,0.9755859375,True,False,True,True,,stop,7,7,0,0.0,85,0.9809782608695652,368,380
+families-duck-5729008,families,duck,sft,5,0.931640625,False,False,True,True,,stop,4,4,0,0.0,46,0.931740614334471,293,323
+families-cactus-5729009,families,cactus,sft,7,0.96875,True,False,True,True,,stop,5,5,0,0.0,63,0.9975062344139651,401,432
+families-duck-5729010,families,duck,sft,5,0.95703125,True,False,True,True,,stop,6,6,0,0.0,66,0.9134328358208955,335,321
+families-cactus-5729011,families,cactus,sft,7,0.98828125,True,False,True,True,,stop,7,7,0,0.0,85,0.9809782608695652,368,367
+families-duck-5729012,families,duck,sft,5,0.974609375,True,False,True,True,,stop,6,6,0,0.0,66,0.9520958083832335,334,328
+families-cactus-5729013,families,cactus,sft,7,0.9794921875,True,False,True,True,,stop,5,5,0,0.0,63,0.962536023054755,347,343
+families-duck-5729014,families,duck,sft,5,0.931640625,False,False,True,True,,stop,5,5,0,0.0,55,0.9709677419354839,310,370
+families-cactus-5729015,families,cactus,sft,7,0.986328125,True,False,True,True,,stop,7,7,0,0.0,85,0.9897172236503856,389,396
+families-duck-5729016,families,duck,sft,5,0.931640625,False,False,True,True,,stop,4,4,0,0.0,46,0.931740614334471,293,323
+families-cactus-5729017,families,cactus,sft,7,0.9931640625,True,False,True,True,,stop,7,7,0,0.0,85,0.9822784810126582,395,389
+families-duck-5729018,families,duck,sft,5,0.9150390625,False,False,True,True,,stop,4,4,0,0.0,46,0.9044368600682594,293,324
+families-cactus-5729019,families,cactus,sft,7,0.8564453125,False,False,True,True,,stop,5,5,0,0.0,63,0.6816976127320955,377,329
+families-duck-5729020,families,duck,sft,5,0.9296875,False,False,True,True,,stop,4,4,0,0.0,46,0.9028213166144201,319,329
+families-cactus-5729021,families,cactus,sft,7,0.9609375,True,False,True,True,,stop,7,7,0,0.0,85,0.9144385026737968,374,351
+families-duck-5729022,families,duck,sft,5,0.955078125,True,False,True,True,,stop,5,5,0,0.0,55,0.8620689655172413,319,309
+families-cactus-5729023,families,cactus,sft,7,0.9716796875,True,False,True,True,,stop,7,7,0,0.0,85,0.9689119170984456,386,391
+families-duck-5729024,families,duck,sft,5,0.9248046875,False,False,True,True,,stop,4,4,0,0.0,46,0.9075907590759076,303,324
+families-cactus-5729025,families,cactus,sft,7,0.9755859375,True,False,True,True,,stop,7,7,0,0.0,85,0.9869451697127938,383,399
+families-duck-5729026,families,duck,sft,5,0.97265625,True,False,True,True,,stop,6,6,0,0.0,66,0.930835734870317,347,327
+families-cactus-5729027,families,cactus,sft,7,0.97265625,True,False,True,True,,stop,7,7,0,0.0,85,0.9652406417112299,374,377
+families-duck-5729028,families,duck,sft,5,0.96875,True,False,True,True,,stop,6,6,0,0.0,66,0.930835734870317,347,331
+families-cactus-5729029,families,cactus,sft,7,0.8505859375,False,False,True,True,,stop,6,6,0,0.0,74,0.7758620689655172,348,359
+families-duck-5729030,families,duck,sft,5,0.9833984375,True,False,True,True,,stop,6,6,0,0.0,66,0.9913544668587896,347,358
+families-cactus-5729031,families,cactus,sft,7,0.986328125,True,False,True,True,,stop,5,5,0,0.0,63,0.9972144846796658,359,372
+instances-spaceship-3729000,instances,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,14,14,0,0.0,,1.0,255,255
+instances-mushroom-3729008,instances,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,353,353
+instances-robot-3729009,instances,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,437,437
+instances-house-3729010,instances,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,474,474
+instances-tree-3729013,instances,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,390,390
+instances-fish-3729014,instances,fish,rectangles,6,1.0,True,True,True,True,,algorithm_complete,26,26,0,0.0,,1.0,315,315
+instances-spaceship-3729015,instances,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,295,295
+instances-mushroom-3729021,instances,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,426,426
+instances-robot-3729022,instances,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,414,414
+instances-house-3729025,instances,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,386,386
+instances-tree-3729026,instances,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,363,363
+instances-fish-3729027,instances,fish,rectangles,6,1.0,True,True,True,True,,algorithm_complete,27,27,0,0.0,,1.0,369,369
+instances-spaceship-3729028,instances,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,283,283
+instances-mushroom-3729032,instances,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,400,400
+instances-robot-3729033,instances,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,492,492
+instances-house-3729034,instances,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,451,451
+instances-tree-3729035,instances,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,409,409
+instances-fish-3729037,instances,fish,rectangles,6,1.0,True,True,True,True,,algorithm_complete,28,28,0,0.0,,1.0,342,342
+instances-spaceship-3729038,instances,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,10,10,0,0.0,,1.0,269,269
+instances-mushroom-3729041,instances,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,342,342
+instances-robot-3729042,instances,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,496,496
+instances-house-3729044,instances,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,430,430
+instances-tree-3729045,instances,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,22,22,0,0.0,,1.0,370,370
+instances-fish-3729046,instances,fish,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,339,339
+instances-spaceship-3729047,instances,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,307,307
+instances-mushroom-3729048,instances,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,400,400
+instances-robot-3729050,instances,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,498,498
+instances-house-3729051,instances,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,14,14,0,0.0,,1.0,518,518
+instances-tree-3729053,instances,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,379,379
+instances-fish-3729054,instances,fish,rectangles,6,1.0,True,True,True,True,,algorithm_complete,30,30,0,0.0,,1.0,359,359
+instances-spaceship-3729056,instances,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,10,10,0,0.0,,1.0,338,338
+instances-mushroom-3729059,instances,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,366,366
+instances-robot-3729060,instances,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,416,416
+instances-house-3729061,instances,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,430,430
+instances-tree-3729062,instances,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,390,390
+instances-fish-3729063,instances,fish,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,362,362
+palettes_positions-spaceship-4729000,palettes_positions,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,361,361
+palettes_positions-mushroom-4729001,palettes_positions,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,327,327
+palettes_positions-robot-4729002,palettes_positions,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,412,412
+palettes_positions-house-4729003,palettes_positions,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,14,14,0,0.0,,1.0,386,386
+palettes_positions-tree-4729005,palettes_positions,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,22,22,0,0.0,,1.0,358,358
+palettes_positions-fish-4729006,palettes_positions,fish,rectangles,5,1.0,True,True,True,True,,algorithm_complete,26,26,0,0.0,,1.0,338,338
+palettes_positions-spaceship-4729007,palettes_positions,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,9,9,0,0.0,,1.0,310,310
+palettes_positions-mushroom-4729009,palettes_positions,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,420,420
+palettes_positions-robot-4729010,palettes_positions,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,538,538
+palettes_positions-house-4729017,palettes_positions,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,14,14,0,0.0,,1.0,448,448
+palettes_positions-tree-4729018,palettes_positions,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,351,351
+palettes_positions-fish-4729022,palettes_positions,fish,rectangles,6,1.0,True,True,True,True,,algorithm_complete,28,28,0,0.0,,1.0,358,358
+palettes_positions-spaceship-4729023,palettes_positions,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,309,309
+palettes_positions-mushroom-4729025,palettes_positions,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,400,400
+palettes_positions-robot-4729026,palettes_positions,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,472,472
+palettes_positions-house-4729033,palettes_positions,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,544,544
+palettes_positions-tree-4729034,palettes_positions,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,375,375
+palettes_positions-fish-4729035,palettes_positions,fish,rectangles,5,1.0,True,True,True,True,,algorithm_complete,23,23,0,0.0,,1.0,362,362
+palettes_positions-spaceship-4729036,palettes_positions,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,283,283
+palettes_positions-mushroom-4729038,palettes_positions,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,20,20,0,0.0,,1.0,342,342
+palettes_positions-robot-4729039,palettes_positions,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,399,399
+palettes_positions-house-4729040,palettes_positions,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,14,14,0,0.0,,1.0,428,428
+palettes_positions-tree-4729041,palettes_positions,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,375,375
+palettes_positions-fish-4729042,palettes_positions,fish,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,351,351
+palettes_positions-spaceship-4729045,palettes_positions,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,315,315
+palettes_positions-mushroom-4729049,palettes_positions,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,445,445
+palettes_positions-robot-4729050,palettes_positions,robot,rectangles,8,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,372,372
+palettes_positions-house-4729051,palettes_positions,house,rectangles,8,1.0,True,True,True,True,,algorithm_complete,14,14,0,0.0,,1.0,386,386
+palettes_positions-tree-4729052,palettes_positions,tree,rectangles,5,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,377,377
+palettes_positions-fish-4729054,palettes_positions,fish,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,360,360
+palettes_positions-spaceship-4729055,palettes_positions,spaceship,rectangles,6,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,287,287
+palettes_positions-mushroom-4729056,palettes_positions,mushroom,rectangles,8,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,306,306
+families-duck-5729000,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,25,25,0,0.0,,1.0,330,330
+families-cactus-5729001,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,344,344
+families-duck-5729002,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,26,26,0,0.0,,1.0,323,323
+families-cactus-5729003,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,330,330
+families-duck-5729004,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,293,293
+families-cactus-5729005,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,383,383
+families-duck-5729006,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,26,26,0,0.0,,1.0,323,323
+families-cactus-5729007,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,368,368
+families-duck-5729008,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,293,293
+families-cactus-5729009,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,401,401
+families-duck-5729010,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,28,28,0,0.0,,1.0,335,335
+families-cactus-5729011,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,368,368
+families-duck-5729012,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,27,27,0,0.0,,1.0,334,334
+families-cactus-5729013,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,347,347
+families-duck-5729014,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,26,26,0,0.0,,1.0,310,310
+families-cactus-5729015,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,389,389
+families-duck-5729016,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,293,293
+families-cactus-5729017,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,395,395
+families-duck-5729018,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,24,24,0,0.0,,1.0,293,293
+families-cactus-5729019,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,377,377
+families-duck-5729020,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,23,23,0,0.0,,1.0,319,319
+families-cactus-5729021,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,374,374
+families-duck-5729022,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,25,25,0,0.0,,1.0,319,319
+families-cactus-5729023,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,386,386
+families-duck-5729024,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,26,26,0,0.0,,1.0,303,303
+families-cactus-5729025,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,383,383
+families-duck-5729026,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,28,28,0,0.0,,1.0,347,347
+families-cactus-5729027,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,374,374
+families-duck-5729028,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,28,28,0,0.0,,1.0,347,347
+families-cactus-5729029,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,11,11,0,0.0,,1.0,348,348
+families-duck-5729030,families,duck,rectangles,5,1.0,True,True,True,True,,algorithm_complete,28,28,0,0.0,,1.0,347,347
+families-cactus-5729031,families,cactus,rectangles,7,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,359,359
+instances-spaceship-3729000,instances,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,255,255
+instances-mushroom-3729008,instances,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,353,353
+instances-robot-3729009,instances,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,437,437
+instances-house-3729010,instances,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,474,474
+instances-tree-3729013,instances,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,390,390
+instances-fish-3729014,instances,fish,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,315,315
+instances-spaceship-3729015,instances,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,295,295
+instances-mushroom-3729021,instances,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,426,426
+instances-robot-3729022,instances,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,414,414
+instances-house-3729025,instances,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,386,386
+instances-tree-3729026,instances,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,363,363
+instances-fish-3729027,instances,fish,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,369,369
+instances-spaceship-3729028,instances,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,283,283
+instances-mushroom-3729032,instances,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,400,400
+instances-robot-3729033,instances,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,492,492
+instances-house-3729034,instances,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,451,451
+instances-tree-3729035,instances,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,409,409
+instances-fish-3729037,instances,fish,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,342,342
+instances-spaceship-3729038,instances,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,269,269
+instances-mushroom-3729041,instances,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,342,342
+instances-robot-3729042,instances,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,496,496
+instances-house-3729044,instances,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,430,430
+instances-tree-3729045,instances,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,370,370
+instances-fish-3729046,instances,fish,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,339,339
+instances-spaceship-3729047,instances,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,307,307
+instances-mushroom-3729048,instances,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,400,400
+instances-robot-3729050,instances,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,498,498
+instances-house-3729051,instances,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,518,518
+instances-tree-3729053,instances,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,379,379
+instances-fish-3729054,instances,fish,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,359,359
+instances-spaceship-3729056,instances,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,338,338
+instances-mushroom-3729059,instances,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,366,366
+instances-robot-3729060,instances,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,416,416
+instances-house-3729061,instances,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,430,430
+instances-tree-3729062,instances,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,390,390
+instances-fish-3729063,instances,fish,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,362,362
+palettes_positions-spaceship-4729000,palettes_positions,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,361,361
+palettes_positions-mushroom-4729001,palettes_positions,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,327,327
+palettes_positions-robot-4729002,palettes_positions,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,412,412
+palettes_positions-house-4729003,palettes_positions,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,386,386
+palettes_positions-tree-4729005,palettes_positions,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,358,358
+palettes_positions-fish-4729006,palettes_positions,fish,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,338,338
+palettes_positions-spaceship-4729007,palettes_positions,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,310,310
+palettes_positions-mushroom-4729009,palettes_positions,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,420,420
+palettes_positions-robot-4729010,palettes_positions,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,538,538
+palettes_positions-house-4729017,palettes_positions,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,448,448
+palettes_positions-tree-4729018,palettes_positions,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,351,351
+palettes_positions-fish-4729022,palettes_positions,fish,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,15,15,0,0.0,,1.0,358,358
+palettes_positions-spaceship-4729023,palettes_positions,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,309,309
+palettes_positions-mushroom-4729025,palettes_positions,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,400,400
+palettes_positions-robot-4729026,palettes_positions,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,472,472
+palettes_positions-house-4729033,palettes_positions,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,544,544
+palettes_positions-tree-4729034,palettes_positions,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,375,375
+palettes_positions-fish-4729035,palettes_positions,fish,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,362,362
+palettes_positions-spaceship-4729036,palettes_positions,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,283,283
+palettes_positions-mushroom-4729038,palettes_positions,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,342,342
+palettes_positions-robot-4729039,palettes_positions,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,399,399
+palettes_positions-house-4729040,palettes_positions,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,428,428
+palettes_positions-tree-4729041,palettes_positions,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,375,375
+palettes_positions-fish-4729042,palettes_positions,fish,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,351,351
+palettes_positions-spaceship-4729045,palettes_positions,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,315,315
+palettes_positions-mushroom-4729049,palettes_positions,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,445,445
+palettes_positions-robot-4729050,palettes_positions,robot,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,372,372
+palettes_positions-house-4729051,palettes_positions,house,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,386,386
+palettes_positions-tree-4729052,palettes_positions,tree,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,12,12,0,0.0,,1.0,377,377
+palettes_positions-fish-4729054,palettes_positions,fish,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,13,13,0,0.0,,1.0,360,360
+palettes_positions-spaceship-4729055,palettes_positions,spaceship,overlapping_rectangles,6,1.0,True,True,True,True,,algorithm_complete,6,6,0,0.0,,1.0,287,287
+palettes_positions-mushroom-4729056,palettes_positions,mushroom,overlapping_rectangles,8,1.0,True,True,True,True,,algorithm_complete,8,8,0,0.0,,1.0,306,306
+families-duck-5729000,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,330,330
+families-cactus-5729001,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,344,344
+families-duck-5729002,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,323,323
+families-cactus-5729003,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,330,330
+families-duck-5729004,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,293,293
+families-cactus-5729005,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,383,383
+families-duck-5729006,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,323,323
+families-cactus-5729007,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,368,368
+families-duck-5729008,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,293,293
+families-cactus-5729009,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,401,401
+families-duck-5729010,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,21,21,0,0.0,,1.0,335,335
+families-cactus-5729011,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,368,368
+families-duck-5729012,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,18,18,0,0.0,,1.0,334,334
+families-cactus-5729013,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,347,347
+families-duck-5729014,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,17,17,0,0.0,,1.0,310,310
+families-cactus-5729015,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,389,389
+families-duck-5729016,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,293,293
+families-cactus-5729017,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,395,395
+families-duck-5729018,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,293,293
+families-cactus-5729019,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,377,377
+families-duck-5729020,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,319,319
+families-cactus-5729021,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,374,374
+families-duck-5729022,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,319,319
+families-cactus-5729023,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,386,386
+families-duck-5729024,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,16,16,0,0.0,,1.0,303,303
+families-cactus-5729025,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,383,383
+families-duck-5729026,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,347,347
+families-cactus-5729027,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,374,374
+families-duck-5729028,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,347,347
+families-cactus-5729029,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,348,348
+families-duck-5729030,families,duck,overlapping_rectangles,5,1.0,True,True,True,True,,algorithm_complete,19,19,0,0.0,,1.0,347,347
+families-cactus-5729031,families,cactus,overlapping_rectangles,7,1.0,True,True,True,True,,algorithm_complete,7,7,0,0.0,,1.0,359,359

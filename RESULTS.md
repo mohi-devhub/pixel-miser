@@ -18,7 +18,7 @@ Deterministic results with paired-icon bootstrap 95% intervals.
 
 | Model | F (all) | F (finished) | Faithful | Finish | Parse | Commands* | L/L_ref* | Output tokens |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Base (strong prompt) | 0.4553 [0.3649, 0.5475] | 0.9291 [0.8839, 0.9687] | 40.0% [31.0%, 50.0%] | 49.0% [40.0%, 59.0%] | 49.0% [40.0%, 59.0%] | 7.0 [7.0, 8.0] | 1.0000 [1.0000, 1.0000] | 3108.8 [2881.9, 3316.9] |
+| Base (strong prompt) | 0.4553 [0.3649, 0.5475] | 0.9291 [0.8839, 0.9687] | 40.0% [31.0%, 50.0%] | 49.0% [40.0%, 59.0%] | 49.0% [40.0%, 59.0%] | 7.0 [7.0, 8.0] | 1.0000 [1.0000, 1.0000] | 3108.85 [2881.9, 3316.9] |
 | SFT | 0.9465 [0.9225, 0.9635] | 0.9561 [0.9454, 0.9655] | 68.0% [60.0%, 75.0%] | 99.0% [97.0%, 100.0%] | 99.0% [97.0%, 100.0%] | 6.0 [6.0, 6.5] | 1.0000 [1.0000, 1.0000] | 73.9 [71.1, 76.8] |
 | RS-SFT | null | null | null | null | null | null | null | null |
 
@@ -30,8 +30,8 @@ Deterministic results with paired-icon bootstrap 95% intervals.
 
 | Model | F (all) | F (finished) | Faithful | Finish | Parse | Commands* | L/L_ref* | Output tokens |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Base (strong prompt) | 0.5117 [0.3475, 0.6652] | 0.9696 [0.9193, 0.9967] | 47.2% [30.6%, 63.9%] | 52.8% [36.1%, 69.4%] | 52.8% [36.1%, 69.4%] | 8.0 [7.0, 8.0] | 1.0000 [1.0000, 1.0000] | 3018.3 [2653.1, 3366.4] |
-| SFT | 0.9983 [0.9967, 0.9995] | 0.9983 [0.9967, 0.9995] | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] | 7.0 [6.0, 8.0] | 1.0000 [1.0000, 1.0000] | 79.6 [74.7, 84.4] |
+| Base (strong prompt) | 0.5117 [0.3475, 0.6652] | 0.9696 [0.9193, 0.9967] | 47.2% [30.6%, 63.9%] | 52.8% [36.1%, 69.4%] | 52.8% [36.1%, 69.4%] | 8.0 [7.0, 8.0] | 1.0000 [1.0000, 1.0000] | 3018.3055555555557 [2653.1, 3366.4] |
+| SFT | 0.9983 [0.9967, 0.9995] | 0.9983 [0.9967, 0.9995] | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] | 7.0 [6.0, 8.0] | 1.0000 [1.0000, 1.0000] | 79.58333333333333 [74.7, 84.4] |
 | RS-SFT | null | null | null | null | null | null | null | null |
 
 *Commands and L/L_ref condition on parseable output. Failed draws remain in all-icon fidelity, faithful share, finish, and parse denominators. Output tokens count returned response tokens, including reasoning. A failed transport attempt's actual tokens remain unknown; its full reservation is charged separately, and all attempts are retained. Per-colour IoU conditions on valid outputs with a nonempty colour union. Paired differences, subset sizes, undefined-bootstrap shares, and stochastic diagnostics are in the evidence records.
@@ -43,7 +43,7 @@ Deterministic results with paired-icon bootstrap 95% intervals.
 | Model | F (all) | F (finished) | Faithful | Finish | Parse | Commands* | L/L_ref* | Output tokens |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Base (strong prompt) | 0.4107 [0.2534, 0.5653] | 0.8761 [0.7570, 0.9717] | 34.4% [18.8%, 50.0%] | 46.9% [31.2%, 62.5%] | 46.9% [31.2%, 62.5%] | 7.0 [2.0, 8.0] | 1.0000 [0.4000, 1.0000] | 3122.5 [2673.6, 3523.2] |
-| SFT | 0.9095 [0.8771, 0.9377] | 0.9095 [0.8771, 0.9377] | 37.5% [18.8%, 53.1%] | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] | 6.0 [5.0, 7.0] | 1.0000 [0.9375, 1.0000] | 75.4 [70.2, 80.9] |
+| SFT | 0.9095 [0.8771, 0.9377] | 0.9095 [0.8771, 0.9377] | 37.5% [18.8%, 53.1%] | 100.0% [100.0%, 100.0%] | 100.0% [100.0%, 100.0%] | 6.0 [5.0, 7.0] | 1.0000 [0.9375, 1.0000] | 75.375 [70.2, 80.9] |
 | RS-SFT | null | null | null | null | null | null | null | null |
 
 *Commands and L/L_ref condition on parseable output. Failed draws remain in all-icon fidelity, faithful share, finish, and parse denominators. Output tokens count returned response tokens, including reasoning. A failed transport attempt's actual tokens remain unknown; its full reservation is charged separately, and all attempts are retained. Per-colour IoU conditions on valid outputs with a nonempty colour union. Paired differences, subset sizes, undefined-bootstrap shares, and stochastic diagnostics are in the evidence records.
@@ -54,8 +54,8 @@ Deterministic results with paired-icon bootstrap 95% intervals.
 
 | Model | F (all) | F (finished) | Faithful | Finish | Parse | Commands* | L/L_ref* | Output tokens |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Base (strong prompt) | 0.4364 [0.2740, 0.5923] | 0.9310 [0.8559, 0.9936] | 37.5% [21.9%, 53.1%] | 46.9% [31.2%, 65.6%] | 46.9% [31.2%, 65.6%] | 7.0 [7.0, 7.0] | 1.0000 [1.0000, 1.0000] | 3197.1 [2812.5, 3556.8] |
-| SFT | 0.9253 [0.8593, 0.9645] | 0.9551 [0.9421, 0.9665] | 62.5% [46.9%, 78.1%] | 96.9% [90.6%, 100.0%] | 96.9% [90.6%, 100.0%] | 5.0 [5.0, 6.0] | 1.0000 [0.8000, 1.0000] | 66.0 [61.3, 71.1] |
+| Base (strong prompt) | 0.4364 [0.2740, 0.5923] | 0.9310 [0.8559, 0.9936] | 37.5% [21.9%, 53.1%] | 46.9% [31.2%, 65.6%] | 46.9% [31.2%, 65.6%] | 7.0 [7.0, 7.0] | 1.0000 [1.0000, 1.0000] | 3197.0625 [2812.5, 3556.8] |
+| SFT | 0.9253 [0.8593, 0.9645] | 0.9551 [0.9421, 0.9665] | 62.5% [46.9%, 78.1%] | 96.9% [90.6%, 100.0%] | 96.9% [90.6%, 100.0%] | 5.0 [5.0, 6.0] | 1.0000 [0.8000, 1.0000] | 66.03125 [61.3, 71.1] |
 | RS-SFT | null | null | null | null | null | null | null | null |
 
 *Commands and L/L_ref condition on parseable output. Failed draws remain in all-icon fidelity, faithful share, finish, and parse denominators. Output tokens count returned response tokens, including reasoning. A failed transport attempt's actual tokens remain unknown; its full reservation is charged separately, and all attempts are retained. Per-colour IoU conditions on valid outputs with a nonempty colour union. Paired differences, subset sizes, undefined-bootstrap shares, and stochastic diagnostics are in the evidence records.

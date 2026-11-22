@@ -6,6 +6,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
 import numpy as np
 
 from artifacts import ROOT, read_record, write_record
@@ -81,6 +82,7 @@ def benchmark(stats):
                 color=TEXT,
                 capsize=5,
                 linewidth=2,
+                zorder=4,
             )
             for px, value, high in zip(x, values, cis[1]):
                 ax.text(
@@ -168,6 +170,86 @@ def tokens(icons, maps):
         spine.set_visible(False)
     finish(fig, "tokens.png")
     return medians
+
+
+def submission_chart(metrics, rows):
+    models = ("base", "sft", "rectangles", "overlapping_rectangles")
+    labels = ("Prompted base", "SFT", "Run merge", "Overlap merge")
+    colours = ("#7556ae", "#007b72", "#b5671d", "#3766ab")
+    measures = ("finish_rate", "faithful_share", "exact_matches")
+    rate_positions = np.arange(len(measures))
+    command_positions = np.arange(len(models))
+    fig, (rates, commands) = plt.subplots(1, 2, figsize=(11, 4.6), layout="constrained")
+    fig.suptitle(
+        f"Pixel Miser on {metrics['base']['n']} locked icons",
+        fontsize=16,
+        weight="bold",
+    )
+
+    for index, (model, label, colour) in enumerate(zip(models, labels, colours)):
+        values = [metrics[model][key] for key in measures]
+        values[-1] /= metrics[model]["n"]
+        rates.bar(
+            rate_positions + (index - 1.5) * 0.2,
+            np.array(values) * 100,
+            0.18,
+            label=label,
+            color=colour,
+        )
+    rates.set(
+        title="All locked icons",
+        ylabel="Share of icons (%)",
+        xticks=rate_positions,
+        xticklabels=("Finish", "At least 95%\npixel match", "Exact\npixel match"),
+        ylim=(0, 105),
+    )
+    rates.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.18),
+        ncols=4,
+        frameon=False,
+        fontsize=8,
+    )
+
+    by_model = {
+        model: {
+            row["icon_id"]: row["commands"]
+            for row in rows
+            if row["method"] == model and row["faithful"]
+        }
+        for model in models
+    }
+    shared = sorted(set.intersection(*(set(data) for data in by_model.values())))
+    rng = np.random.default_rng(1729)
+    offsets = rng.uniform(-0.18, 0.18, len(shared))
+    for position, model, colour in zip(command_positions, models, colours):
+        counts = [by_model[model][icon] for icon in shared]
+        commands.scatter(
+            position + offsets, counts, color=colour, alpha=0.76, s=23, linewidths=0
+        )
+        if counts:
+            commands.hlines(
+                statistics.median(counts),
+                position - 0.24,
+                position + 0.24,
+                color="#20252a",
+                linewidth=2,
+            )
+    commands.set(
+        title=f"Faithful under every method (n={len(shared)})",
+        ylabel="Drawing commands",
+        xticks=command_positions,
+        xticklabels=("Prompted\nbase", "SFT", "Run\nmerge", "Overlap\nmerge"),
+        xlim=(-0.45, len(models) - 0.55),
+        ylim=(0, None),
+    )
+    commands.yaxis.set_major_locator(MaxNLocator(integer=True))
+    for ax in (rates, commands):
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", alpha=0.25)
+        ax.spines[["right", "top"]].set_visible(False)
+    fig.savefig(ROOT / "figures/rectangle-baseline.png", dpi=170)
+    plt.close(fig)
 
 
 def main():

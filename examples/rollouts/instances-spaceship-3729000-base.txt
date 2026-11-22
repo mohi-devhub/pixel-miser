@@ -1,0 +1,8 @@
+```pixel
+rect 11 3 6 3 purple
+rect 9 6 10 16 purple
+rect 5 13 19 7 purple
+rect 11 9 6 6 blue
+rect 10 22 4 2 orange
+rect 15 22 3 2 yellow
+```

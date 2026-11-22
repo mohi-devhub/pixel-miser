@@ -238,7 +238,9 @@ def chart(icons, maps):
                 color=colours[name],
                 label=f"{display_model(name)} ({failed} parse failures)",
             )
-        ax.axhline(0.95, color="#888888", ls="--", lw=1)
+        ax.axhline(
+            0.95, color="#888888", ls="--", lw=1, label="Faithful threshold (95%)"
+        )
         ax.set(title=stratum.replace("_", " / "), xlabel="Valid commands")
         ax.legend(fontsize=8, loc="lower left")
         ax.set_ylim(-0.03, 1.03)
@@ -265,9 +267,8 @@ def cell(evidence, key, percentage=False):
     def fmt(number):
         return f"{number * scale:.{digits}f}{suffix}"
 
-    return (
-        f"{fmt(value)} [{fmt(bounds[0])}, {fmt(bounds[1])}]" if bounds else fmt(value)
-    )
+    point = str(value) if key == "mean_output_tokens" else fmt(value)
+    return f"{point} [{fmt(bounds[0])}, {fmt(bounds[1])}]" if bounds else point
 
 
 def main():

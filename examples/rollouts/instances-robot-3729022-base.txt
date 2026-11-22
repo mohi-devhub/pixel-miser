@@ -1,0 +1,10 @@
+```pixel
+rect 5 5 20 19 red
+rect 15 3 2 2 yellow
+rect 8 7 14 12 white
+rect 11 11 2 2 black
+rect 17 11 2 2 black
+rect 11 17 8 2 yellow
+rect 7 24 5 3 black
+rect 18 24 5 3 black
+```

@@ -18,3 +18,12 @@ Total estimated spend including the margin and conservative failure charges: **$
 ## Storage ledger
 
 Checkpoint and sampler sizes are checked before each save. Account inventory and checkpoint addresses are not distributed with this repository.
+
+## Submission follow-up
+
+| Gate | Tinker calls | Additional estimated spend |
+| --- | ---: | ---: |
+| Gate 1 audit | 0 | $0.00 |
+| Gate 2 offline fixes | 0 | $0.00 |
+
+Task spend was **$0.00 of the $3.00 cap**. The learning-rate sweep and optional evaluation were skipped. The ledger above covers the historical pilot.

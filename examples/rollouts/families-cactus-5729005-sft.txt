@@ -1,0 +1,9 @@
+```pixel
+rect 11 3 9 21 green
+rect 4 6 5 10 green
+rect 9 10 2 3 green
+rect 20 9 7 11 green
+rect 20 12 2 3 green
+rect 9 24 13 5 orange
+line 13.5 7 13.5 20 yellow
+```

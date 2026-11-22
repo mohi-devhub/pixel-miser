@@ -1,0 +1,7 @@
+```pixel
+circle 15 17 10 yellow
+circle 21 12 6 yellow
+rect 24 11 5 3 orange
+rect 6 16 8 4 orange
+px 22 9 black
+```
