@@ -18,6 +18,8 @@ def main():
     for icon in development:
         assert icon["geometry_id"] == geometry_id(icon["reference"], icon["position"])
     saved_response_count = 0
+    locked_counts = {}
+    icons = test_ids = None
     if (ROOT / "data/lock.md").exists():
         from pilot import verify_lock
 
@@ -33,27 +35,35 @@ def main():
             map(len, manifests)
         )
         icons = {r["id"]: r for group in manifests for r in group}
-        for filename in (
-            "base-progress.md",
-            "sft-progress.md",
-            "rl-progress.md",
-            "rs-rollouts.md",
-        ):
-            path = ROOT / "evidence" / filename
-            if not path.exists():
+        test_ids = {r["id"] for r in manifests[-1]}
+
+    progress = {f"{name}-progress.md": name for name in ("base", "sft", "rl")}
+    for filename in (*progress, "rs-rollouts.md"):
+        path = ROOT / "evidence" / filename
+        model = progress.get(filename)
+        if not path.exists() or (icons is None and model is None):
+            continue
+        if model is not None:
+            locked_counts[model] = 0
+        for record in read_record(path):
+            if model is not None:
+                if test_ids is None:
+                    test_ids = {r["id"] for r in read_record(ROOT / "data/test.md")}
+                if record["icon_id"] in test_ids:
+                    locked_counts[model] += len(record["samples"])
+            if icons is None:
                 continue
-            for record in read_record(path):
-                icon = icons[record["icon_id"]]
-                saved_response_count += len(record["samples"])
-                for sample in record["samples"]:
-                    actual = score(sample["text"], target(icon), icon["L_ref"])
-                    assert all(sample[key] == value for key, value in actual.items())
-                    if record["status"] != "failed_terminal":
-                        assert sample["output_tokens"] == len(sample["tokens"])
+            icon = icons[record["icon_id"]]
+            saved_response_count += len(record["samples"])
+            for sample in record["samples"]:
+                actual = score(sample["text"], target(icon), icon["L_ref"])
+                assert all(sample[key] == value for key, value in actual.items())
                 if record["status"] != "failed_terminal":
-                    assert record["usage"]["sample"] == sum(
-                        s["output_tokens"] for s in record["samples"]
-                    )
+                    assert sample["output_tokens"] == len(sample["tokens"])
+            if record["status"] != "failed_terminal":
+                assert record["usage"]["sample"] == sum(
+                    s["output_tokens"] for s in record["samples"]
+                )
     report = {
         "at": now(),
         "tests_run": result.testsRun,
@@ -61,15 +71,7 @@ def main():
         "failures": len(result.failures),
         "saved_scores_recomputed": True,
         "saved_response_count": saved_response_count,
-        "locked_observed_test_responses": {
-            name: sum(
-                len(r["samples"])
-                for r in read_record(ROOT / f"evidence/{name}-progress.md")
-                if r["icon_id"] in {i["id"] for i in read_record(ROOT / "data/test.md")}
-            )
-            for name in ("base", "sft", "rl")
-            if (ROOT / f"evidence/{name}-progress.md").exists()
-        },
+        "locked_observed_test_responses": locked_counts,
         "unresolved_usage_gate_verified": bool(totals()["reserved_usd"]),
         "development_geometry_verified": True,
         "source_sha256": {
