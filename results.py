@@ -58,11 +58,11 @@ def interval(values):
     }
 
 
-def compare(left, right):
-    a, b = measures(left), measures(right)
+def compare(samples, metrics, left, right):
+    a, b = metrics[left], metrics[right]
     paired = [
         (x, y)
-        for x, y in zip(left, right)
+        for x, y in zip(samples[left], samples[right])
         if x["faithful"] and y["faithful"] and x["L"] and y["L"]
     ]
     return {
@@ -117,7 +117,7 @@ def compute():
             for a, b in (("base", "sft"), ("sft", "rl"), ("base", "rl"))
             if a in samples and b in samples
         ]
-        comparisons = {f"{b}_vs_{a}": compare(samples[a], samples[b]) for a, b in pairs}
+        comparisons = {f"{b}_vs_{a}": compare(samples, point, a, b) for a, b in pairs}
         pair_estimates = {
             pair: {key: [] for key in values} for pair, values in comparisons.items()
         }
@@ -127,12 +127,13 @@ def compute():
             drawn = {
                 name: [data[i] for i in positions] for name, data in samples.items()
             }
-            for name, data in drawn.items():
-                for key, value in measures(data).items():
+            metrics = {name: measures(data) for name, data in drawn.items()}
+            for name, values in metrics.items():
+                for key, value in values.items():
                     if key in KEYS:
                         estimates[name][key].append(value)
             for a, b in pairs:
-                for key, value in compare(drawn[a], drawn[b]).items():
+                for key, value in compare(drawn, metrics, a, b).items():
                     pair_estimates[f"{b}_vs_{a}"][key].append(value)
         for name, values in point.items():
             colour_iou = {}

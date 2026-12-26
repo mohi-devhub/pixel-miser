@@ -343,7 +343,7 @@ def main():
         }
         summary["paired_commands"][stratum] = {}
         for left, right in (("base", "sft"), ("rectangles", "sft")):
-            paired = compare(subset[left], subset[right])
+            paired = compare(subset, summary["methods"][stratum], left, right)
             summary["paired_commands"][stratum][f"{right}_vs_{left}"] = {
                 "joint_faithful_n": paired["joint_faithful_n"],
                 "joint_command_ratio": paired["joint_command_ratio"],
